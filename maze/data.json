@@ -2,5 +2,7 @@
   "code": "tds-714282f83f",
   "orders": 14,
   "revenue": 3054,
-  "top_item": "vada"
+  "top_item": "vada",
+  "version": 2,
+  "currency": "INR"
 }
